@@ -18,7 +18,7 @@ The files are in the release [Packages](https://github.com/pingpongshow/arknas-p
 - Every package is signed. A server refuses a package that isn't, or that was changed.
 - Nothing about your server is sent here. GitHub sees its address on the internet, as with every download.
 
-Without internet, load the `.pkg` file on another computer, and choose **From a file …** on the plugin's page. The Nvidia driver has the kernel in its name. Your server shows its own under Tools, Hardware.
+Without internet, load the `.pkg` file on another computer, and choose **From a file …** on the plugin's page. The Nvidia driver has the kernel in its name. Your server shows its own on the Dashboard.
 
 ## Plugins in containers
 
